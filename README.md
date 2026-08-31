@@ -1,4 +1,4 @@
-# 📊 Credit Default Risk Prediction
+# 📊 Credit Default Risk Prediction - Rakamin x ID/X Partners
 
 Binary classification project to predict whether a loan borrower will default (`Charged Off`) or fully repay (`Fully Paid`), trained on 205,000+ loans from LendingClub (2007–2014). The goal is to flag high-risk borrowers before approval and reduce losses from bad loans.
 
@@ -15,7 +15,7 @@ Binary classification project to predict whether a loan borrower will default (`
 | F1-score | 0.4071 |
 | Accuracy | 64.49% |
 
-Logistic Regression was chosen over Random Forest and Decision Tree — not because it has the highest accuracy, but because it delivers the **highest recall on the default class** with nearly **zero overfitting** (train-test AUC gap of just 0.13%). In credit risk, missing a bad borrower costs 3–5× more than rejecting a good one, so recall is the metric that matters.
+Logistic Regression was chosen over Random Forest and Decision Tree, not because it has the highest accuracy, but because it delivers the **highest recall on the default class** with nearly **zero overfitting** (train-test AUC gap of just 0.13%). In credit risk, missing a bad borrower costs 3–5× more than rejecting a good one, so recall is the metric that matters.
 
 ![Model Performance Comparison](images/model_comparison.png)
 
@@ -56,12 +56,12 @@ ml-credit-default-risk/
 
 ## 📋 Workflow
 
-1. **Data Preprocessing** — Load 450K+ raw loans from LendingClub, filter to completed loans only (Fully Paid / Charged Off → 205,521 records)
-2. **Data Cleaning** — Drop post-loan columns (data leakage), columns with >50% missing, fix string-to-numeric conversions, impute missing values (median/mode), clip income outliers at 99th percentile
-3. **EDA** — Check target imbalance (~18.5% default rate), correlation heatmap, feature distributions per class
-4. **Feature Engineering** — Select 11 numerical + 6 categorical features, one-hot encode → 52 features total
-5. **Modeling** — Train Logistic Regression, Decision Tree, Random Forest — all with `class_weight='balanced'`
-6. **Evaluation** — Compare across accuracy, precision, recall, F1, ROC-AUC; check overfitting with train-test AUC gap
+1. **Data Preprocessing** -> Load 450K+ raw loans from LendingClub, filter to completed loans only (Fully Paid / Charged Off → 205,521 records)
+2. **Data Cleaning** —> Drop post-loan columns (data leakage), columns with >50% missing, fix string-to-numeric conversions, impute missing values (median/mode), clip income outliers at 99th percentile
+3. **EDA** —> Check target imbalance (~18.5% default rate), correlation heatmap, feature distributions per class
+4. **Feature Engineering** —> Select 11 numerical + 6 categorical features, one-hot encode → 52 features total
+5. **Modeling** —> Train Logistic Regression, Decision Tree, Random Forest — all with `class_weight='balanced'`
+6. **Evaluation** —> Compare across accuracy, precision, recall, F1, ROC-AUC; check overfitting with train-test AUC gap
 
 ---
 
