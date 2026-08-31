@@ -71,7 +71,7 @@ Evaluated on 51,381 loans (25% test set, stratified split):
 
 | Model | Accuracy | Precision | Recall | F1-score | ROC-AUC |
 |---|---|---|---|---|---|
-| **Logistic Regression** ⭐ | 0.6449 | 0.2944 | **0.6597** | **0.4071** | 0.7040 |
+| **Logistic Regression**  | 0.6449 | 0.2944 | **0.6597** | **0.4071** | 0.7040 |
 | Random Forest | 0.6681 | 0.3038 | 0.6161 | 0.4069 | **0.7055** |
 | Decision Tree | 0.6211 | 0.2693 | 0.6132 | 0.3743 | 0.6621 |
 
